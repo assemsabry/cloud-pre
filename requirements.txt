@@ -1,0 +1,10 @@
+torch>=2.0.0
+numpy
+pandas
+matplotlib
+huggingface_hub
+safetensors
+einops
+accelerate
+utilsforecast
+wandb
