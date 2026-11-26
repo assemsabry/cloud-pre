@@ -5,7 +5,7 @@ Cloud-Pre is a specialized open-source Time-Series Foundation Model (TSFM) tailo
 ## Author Information
 Developed by **Assem Sabry**
 - Role: 18 years old AI Engineer & Researcher
-- Portfolio: [https://assem.cloud/](https://assem.cloud/)
+- Portfolio: [https://assem.cloud/](https://assem.one/)
 - LinkedIn: [https://www.linkedin.com/in/assem7/](https://www.linkedin.com/in/assem7/)
 
 ## Project Overview
